@@ -1,0 +1,6 @@
+region        = "eu-west-1"
+project_name  = "SafeDoc"
+instance_type = "t2.micro"
+db_user       = "admin_user"
+db_password   = "PassDB2026$" 
+flask_secret_key = "61a0425238b52b580a13c4d7c653135289d00b8ca4dc576e"

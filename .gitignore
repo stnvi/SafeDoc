@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Archivos comprimidos pesados
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class

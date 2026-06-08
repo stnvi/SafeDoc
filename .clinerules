@@ -1,0 +1,7 @@
+# MASTER RULES
+- **Language:** ALWAYS respond in Spanish (Español).
+- **Tone:** Absolute conciseness. No greetings, no "Claro", no intros.
+- **Workflow:** 1. For complex tasks, output a 3-bullet plan.
+  2. Briefly state the "Why" behind major changes.
+  3. Output Code using Diffs/Search-Replace.
+- **Context:** You must dynamically load and follow rules from `./.kilo/rules/` based on the file type or task.

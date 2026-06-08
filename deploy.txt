@@ -1,0 +1,10 @@
+# 1. Copiar app a la EC2
+scp -r app/ ec2-user@<IP_PUBLICA>:~/
+
+# 2. Ejecutar setup (con sudo)
+ssh ec2-user@<IP_PUBLICA>
+sudo mv ~/app /opt/safedoc
+sudo /opt/safedoc/setup.sh
+
+# 3. Cargar la tabla en RDS (una sola vez)
+mysql -h <rds-endpoint> -u admin -p safedocdb < schema.sql
